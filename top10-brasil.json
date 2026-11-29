@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T09:43:30.623Z",
+  "updated": "2026-11-29T09:45:42.996Z",
   "source": "FlixPatrol via FlareSolverr",
   "providers": {
     "prime": {
@@ -34,7 +34,7 @@
         },
         {
           "rank": 8,
-          "title": "Reacher"
+          "title": "Final Table"
         },
         {
           "rank": 9,
@@ -42,17 +42,17 @@
         },
         {
           "rank": 10,
-          "title": "Final Table"
+          "title": "Reacher"
         }
       ],
       "movies": [
         {
           "rank": 1,
-          "title": "Clashing Through the Snow"
+          "title": "Alarum"
         },
         {
           "rank": 2,
-          "title": "Perfect Liars"
+          "title": "Clashing Through the Snow"
         },
         {
           "rank": 3,
@@ -60,19 +60,19 @@
         },
         {
           "rank": 4,
-          "title": "The Mongoose"
+          "title": "Perfect Liars"
         },
         {
           "rank": 5,
-          "title": "Drive - The Pretenders"
+          "title": "The Mongoose"
         },
         {
           "rank": 6,
-          "title": "Apocalypse Z: New World"
+          "title": "Drive - The Pretenders"
         },
         {
           "rank": 7,
-          "title": "Michael"
+          "title": "Fierce Cop"
         },
         {
           "rank": 8,
@@ -80,11 +80,11 @@
         },
         {
           "rank": 9,
-          "title": "The Huntsman"
+          "title": "Michael"
         },
         {
           "rank": 10,
-          "title": "Harry Potter and the Prisoner of Azkaban"
+          "title": "We Live in Time"
         }
       ]
     },
@@ -92,85 +92,85 @@
       "series": [
         {
           "rank": 1,
-          "title": "Aeroporto: Área Restrita"
-        },
-        {
-          "rank": 2,
-          "title": "City of God: The Fight Rages On"
-        },
-        {
-          "rank": 3,
-          "title": "La Promesa"
-        },
-        {
-          "rank": 4,
           "title": "MasterChef: Professionals (BR)"
         },
         {
-          "rank": 5,
-          "title": "The Gilded Age"
+          "rank": 2,
+          "title": "Aeroporto: Área Restrita"
         },
         {
-          "rank": 6,
-          "title": "Naked and Afraid: Brazil"
+          "rank": 3,
+          "title": "City of God: The Fight Rages On"
         },
         {
-          "rank": 7,
-          "title": "War"
-        },
-        {
-          "rank": 8,
-          "title": "Mother"
-        },
-        {
-          "rank": 9,
+          "rank": 4,
           "title": "Georgie & Mandy's First Marriage"
         },
         {
+          "rank": 5,
+          "title": "La Promesa"
+        },
+        {
+          "rank": 6,
+          "title": "The Gilded Age"
+        },
+        {
+          "rank": 7,
+          "title": "Naked and Afraid: Brazil"
+        },
+        {
+          "rank": 8,
+          "title": "Bake Off Brasil: Mão na Massa"
+        },
+        {
+          "rank": 9,
+          "title": "Dragon Ball Super: Beerus"
+        },
+        {
           "rank": 10,
-          "title": "Next Level Chef"
+          "title": "Line of Fire"
         }
       ],
       "movies": [
         {
           "rank": 1,
-          "title": "The End of Oak Street"
+          "title": "Spider-Man: Brand New Day"
         },
         {
           "rank": 2,
-          "title": "Insidious: Out of the Further"
+          "title": "The End of Oak Street"
         },
         {
           "rank": 3,
-          "title": "The Pout-Pout Fish"
+          "title": "Insidious: Out of the Further"
         },
         {
           "rank": 4,
-          "title": "The Legend of Tarzan"
+          "title": "The Pout-Pout Fish"
         },
         {
           "rank": 5,
-          "title": "Triple 9"
+          "title": "The Breadwinner"
         },
         {
           "rank": 6,
-          "title": "Matilda"
+          "title": "Envy"
         },
         {
           "rank": 7,
-          "title": "The Mule"
+          "title": "Matilda"
         },
         {
           "rank": 8,
-          "title": "O Advogado de Deus"
+          "title": "Crô"
         },
         {
           "rank": 9,
-          "title": "Blade Runner 2049"
+          "title": "The Legend of Tarzan"
         },
         {
           "rank": 10,
-          "title": "Call Me by Your Name"
+          "title": "Triple 9"
         }
       ]
     },
@@ -182,31 +182,31 @@
         },
         {
           "rank": 2,
-          "title": "South Park"
-        },
-        {
-          "rank": 3,
-          "title": "Dexter"
-        },
-        {
-          "rank": 4,
-          "title": "MobLand"
-        },
-        {
-          "rank": 5,
           "title": "Dexter: Resurrection"
         },
         {
+          "rank": 3,
+          "title": "MobLand"
+        },
+        {
+          "rank": 4,
+          "title": "Dexter"
+        },
+        {
+          "rank": 5,
+          "title": "South Park"
+        },
+        {
           "rank": 6,
-          "title": "Ghosts"
+          "title": "Marshals"
         },
         {
           "rank": 7,
-          "title": "SpongeBob SquarePants"
+          "title": "Ghosts"
         },
         {
           "rank": 8,
-          "title": "Marshals"
+          "title": "Lioness"
         },
         {
           "rank": 9,
@@ -214,13 +214,13 @@
         },
         {
           "rank": 10,
-          "title": "Lioness"
+          "title": "Criminal Minds"
         }
       ],
       "movies": [
         {
           "rank": 1,
-          "title": "Oscar Shaw"
+          "title": "Thieves Highway"
         },
         {
           "rank": 2,
@@ -228,31 +228,31 @@
         },
         {
           "rank": 3,
-          "title": "Thieves Highway"
+          "title": "Oscar Shaw"
         },
         {
           "rank": 4,
-          "title": "Off the Grid"
-        },
-        {
-          "rank": 5,
           "title": "Scary Movie"
         },
         {
-          "rank": 6,
-          "title": "Exit Protocol"
+          "rank": 5,
+          "title": "Off the Grid"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "A Score to Settle"
         },
         {
+          "rank": 7,
+          "title": "Exit Protocol"
+        },
+        {
           "rank": 8,
-          "title": "Hungria: A Escolha de um Sonho"
+          "title": "Jackass: Best and Last"
         },
         {
           "rank": 9,
-          "title": "The Last Stand of Ellen Cole"
+          "title": "Hungria: A Escolha de um Sonho"
         },
         {
           "rank": 10,
@@ -272,11 +272,11 @@
         },
         {
           "rank": 3,
-          "title": "Ted Lasso"
+          "title": "Brothers"
         },
         {
           "rank": 4,
-          "title": "Silo"
+          "title": "Ted Lasso"
         },
         {
           "rank": 5,
@@ -284,7 +284,7 @@
         },
         {
           "rank": 6,
-          "title": "Brothers"
+          "title": "Silo"
         },
         {
           "rank": 7,
@@ -310,7 +310,7 @@
         },
         {
           "rank": 2,
-          "title": "A Charlie Brown Thanksgiving"
+          "title": "Mayday"
         },
         {
           "rank": 3,
@@ -318,31 +318,31 @@
         },
         {
           "rank": 4,
-          "title": "Mayday"
-        },
-        {
-          "rank": 5,
           "title": "F1"
         },
         {
-          "rank": 6,
-          "title": "Being Heumann"
-        },
-        {
-          "rank": 7,
+          "rank": 5,
           "title": "Tenzing"
         },
         {
-          "rank": 8,
-          "title": "Snoopy Presents: 12 Days of Snoopy"
-        },
-        {
-          "rank": 9,
+          "rank": 6,
           "title": "Matchbox"
         },
         {
-          "rank": 10,
+          "rank": 7,
+          "title": "Snoopy Presents: 12 Days of Snoopy"
+        },
+        {
+          "rank": 8,
           "title": "The Gorge"
+        },
+        {
+          "rank": 9,
+          "title": "Being Heumann"
+        },
+        {
+          "rank": 10,
+          "title": "A Charlie Brown Thanksgiving"
         }
       ]
     },
@@ -350,23 +350,23 @@
       "series": [
         {
           "rank": 1,
-          "title": "The Remarried Empress"
-        },
-        {
-          "rank": 2,
           "title": "Percy Jackson and the Olympians"
         },
         {
+          "rank": 2,
+          "title": "The Remarried Empress"
+        },
+        {
           "rank": 3,
-          "title": "Merry Berry Love"
+          "title": "Tokyo Revengers"
         },
         {
           "rank": 4,
-          "title": "VisionQuest"
+          "title": "The Perfect Lie"
         },
         {
           "rank": 5,
-          "title": "All's Fair"
+          "title": "VisionQuest"
         },
         {
           "rank": 6,
@@ -378,15 +378,15 @@
         },
         {
           "rank": 8,
-          "title": "The Voice Brasil"
+          "title": "Coven Academy"
         },
         {
           "rank": 9,
-          "title": "Phony"
+          "title": "Merry Berry Love"
         },
         {
           "rank": 10,
-          "title": "Outlander: Blood of My Blood"
+          "title": "All's Fair"
         }
       ],
       "movies": [
@@ -404,31 +404,31 @@
         },
         {
           "rank": 4,
-          "title": "X-Men"
-        },
-        {
-          "rank": 5,
           "title": "Spider-Man: No Way Home"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Home Alone"
         },
         {
-          "rank": 7,
-          "title": "The Grinch"
+          "rank": 6,
+          "title": "X-Men"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "The Fantastic 4: First Steps"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Thunderbolts*"
         },
         {
+          "rank": 9,
+          "title": "The Grinch"
+        },
+        {
           "rank": 10,
-          "title": "X2: X-Men United"
+          "title": "Mickey's Home Alone"
         }
       ]
     }
