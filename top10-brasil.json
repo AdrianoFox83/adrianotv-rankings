@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:10:56.897Z",
+  "updated": "2026-12-02T06:30:55.022Z",
   "source": "FlixPatrol via FlareSolverr",
   "providers": {
     "prime": {
@@ -26,11 +26,11 @@
         },
         {
           "rank": 6,
-          "title": "Final Table"
+          "title": "Off Campus"
         },
         {
           "rank": 7,
-          "title": "Off Campus"
+          "title": "Final Table"
         },
         {
           "rank": 8,
@@ -48,11 +48,11 @@
       "movies": [
         {
           "rank": 1,
-          "title": "Alarum"
+          "title": "Clashing Through the Snow"
         },
         {
           "rank": 2,
-          "title": "Clashing Through the Snow"
+          "title": "Alarum"
         },
         {
           "rank": 3,
@@ -60,11 +60,11 @@
         },
         {
           "rank": 4,
-          "title": "The Mongoose"
+          "title": "Perfect Liars"
         },
         {
           "rank": 5,
-          "title": "Perfect Liars"
+          "title": "The Mongoose"
         },
         {
           "rank": 6,
@@ -76,15 +76,15 @@
         },
         {
           "rank": 8,
-          "title": "Apocalypse Z: New World"
-        },
-        {
-          "rank": 9,
           "title": "Harry Potter and the Philosopher's Stone"
         },
         {
+          "rank": 9,
+          "title": "Harry Potter and the Prisoner of Azkaban"
+        },
+        {
           "rank": 10,
-          "title": "We Live in Time"
+          "title": "Apocalypse Z: New World"
         }
       ]
     },
@@ -92,43 +92,43 @@
       "series": [
         {
           "rank": 1,
-          "title": "MasterChef: Professionals (BR)"
-        },
-        {
-          "rank": 2,
-          "title": "Aeroporto: Área Restrita"
-        },
-        {
-          "rank": 3,
           "title": "City of God: The Fight Rages On"
         },
         {
-          "rank": 4,
-          "title": "Georgie & Mandy's First Marriage"
+          "rank": 2,
+          "title": "MasterChef: Professionals (BR)"
         },
         {
-          "rank": 5,
+          "rank": 3,
+          "title": "Aeroporto: Área Restrita"
+        },
+        {
+          "rank": 4,
           "title": "The Gilded Age"
         },
         {
+          "rank": 5,
+          "title": "Georgie & Mandy's First Marriage"
+        },
+        {
           "rank": 6,
-          "title": "La Promesa"
+          "title": "90 Day Fiancé: Before the 90 Days"
         },
         {
           "rank": 7,
-          "title": "Naked and Afraid: Brazil"
+          "title": "La Promesa"
         },
         {
           "rank": 8,
-          "title": "Bake Off Brasil: Mão na Massa"
+          "title": "Naked and Afraid: Brazil"
         },
         {
           "rank": 9,
-          "title": "Dragon Ball Super: Beerus"
+          "title": "War"
         },
         {
           "rank": 10,
-          "title": "War"
+          "title": "Dragon Ball Super: Beerus"
         }
       ],
       "movies": [
@@ -146,7 +146,7 @@
         },
         {
           "rank": 4,
-          "title": "The Pout-Pout Fish"
+          "title": "The Breadwinner"
         },
         {
           "rank": 5,
@@ -154,11 +154,11 @@
         },
         {
           "rank": 6,
-          "title": "The Breadwinner"
+          "title": "The Pout-Pout Fish"
         },
         {
           "rank": 7,
-          "title": "Crô"
+          "title": "White Chicks"
         },
         {
           "rank": 8,
@@ -170,7 +170,7 @@
         },
         {
           "rank": 10,
-          "title": "Matilda"
+          "title": "Spider-Man: Homecoming"
         }
       ]
     },
@@ -198,45 +198,45 @@
         },
         {
           "rank": 6,
-          "title": "Ghosts"
+          "title": "Marshals"
         },
         {
           "rank": 7,
-          "title": "SpongeBob SquarePants"
+          "title": "Ghosts"
         },
         {
           "rank": 8,
-          "title": "Yellowstone"
+          "title": "SpongeBob SquarePants"
         },
         {
           "rank": 9,
-          "title": "Criminal Minds"
+          "title": "Yellowstone"
         },
         {
           "rank": 10,
-          "title": "Marshals"
+          "title": "Criminal Minds"
         }
       ],
       "movies": [
         {
           "rank": 1,
-          "title": "Drive Through Fire"
-        },
-        {
-          "rank": 2,
-          "title": "Thieves Highway"
-        },
-        {
-          "rank": 3,
           "title": "Oscar Shaw"
         },
         {
+          "rank": 2,
+          "title": "Drive Through Fire"
+        },
+        {
+          "rank": 3,
+          "title": "Thieves Highway"
+        },
+        {
           "rank": 4,
-          "title": "Off the Grid"
+          "title": "Scary Movie"
         },
         {
           "rank": 5,
-          "title": "Scary Movie"
+          "title": "Off the Grid"
         },
         {
           "rank": 6,
@@ -248,7 +248,7 @@
         },
         {
           "rank": 8,
-          "title": "Exit 8"
+          "title": "The Bayou"
         },
         {
           "rank": 9,
@@ -264,35 +264,35 @@
       "series": [
         {
           "rank": 1,
-          "title": "Nocturne"
-        },
-        {
-          "rank": 2,
           "title": "12 12 12"
         },
         {
-          "rank": 3,
-          "title": "Brothers"
+          "rank": 2,
+          "title": "Nocturne"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Ted Lasso"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Silo"
         },
         {
-          "rank": 6,
-          "title": "Stick"
-        },
-        {
-          "rank": 7,
+          "rank": 5,
           "title": "Dark Matter"
         },
         {
-          "rank": 8,
+          "rank": 6,
+          "title": "Brothers"
+        },
+        {
+          "rank": 7,
           "title": "Slow Horses"
+        },
+        {
+          "rank": 8,
+          "title": "Stick"
         },
         {
           "rank": 9,
@@ -318,23 +318,23 @@
         },
         {
           "rank": 4,
-          "title": "Tenzing"
-        },
-        {
-          "rank": 5,
           "title": "F1"
         },
         {
+          "rank": 5,
+          "title": "Snoopy Presents: 12 Days of Snoopy"
+        },
+        {
           "rank": 6,
-          "title": "Matchbox"
+          "title": "Tenzing"
         },
         {
           "rank": 7,
-          "title": "The Gorge"
+          "title": "Matchbox"
         },
         {
           "rank": 8,
-          "title": "Snoopy Presents: 12 Days of Snoopy"
+          "title": "The Gorge"
         },
         {
           "rank": 9,
@@ -358,31 +358,31 @@
         },
         {
           "rank": 3,
-          "title": "Outlander: Blood of My Blood"
+          "title": "The Voice Brasil"
         },
         {
           "rank": 4,
-          "title": "VisionQuest"
+          "title": "Outlander: Blood of My Blood"
         },
         {
           "rank": 5,
-          "title": "Tokyo Revengers"
+          "title": "VisionQuest"
         },
         {
           "rank": 6,
-          "title": "The Perfect Lie"
-        },
-        {
-          "rank": 7,
           "title": "Loki"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Perfect Crown"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Coven Academy"
+        },
+        {
+          "rank": 9,
+          "title": "Tokyo Revengers"
         },
         {
           "rank": 10,
@@ -416,15 +416,15 @@
         },
         {
           "rank": 7,
-          "title": "X-Men"
-        },
-        {
-          "rank": 8,
           "title": "Thunderbolts*"
         },
         {
+          "rank": 8,
+          "title": "X-Men"
+        },
+        {
           "rank": 9,
-          "title": "The Grinch"
+          "title": "Home Alone 2: Lost in New York"
         },
         {
           "rank": 10,
