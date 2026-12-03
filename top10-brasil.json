@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T06:30:55.022Z",
+  "updated": "2026-12-03T10:57:24.310Z",
   "source": "FlixPatrol via FlareSolverr",
   "providers": {
     "prime": {
@@ -38,11 +38,11 @@
         },
         {
           "rank": 9,
-          "title": "Carrie"
+          "title": "Reacher"
         },
         {
           "rank": 10,
-          "title": "Reacher"
+          "title": "Carrie"
         }
       ],
       "movies": [
@@ -56,15 +56,15 @@
         },
         {
           "rank": 3,
-          "title": "Obsession"
-        },
-        {
-          "rank": 4,
           "title": "Perfect Liars"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "The Mongoose"
+        },
+        {
+          "rank": 5,
+          "title": "Obsession"
         },
         {
           "rank": 6,
@@ -72,19 +72,19 @@
         },
         {
           "rank": 7,
-          "title": "Michael"
-        },
-        {
-          "rank": 8,
           "title": "Harry Potter and the Philosopher's Stone"
         },
         {
+          "rank": 8,
+          "title": "The Hunger Games: Catching Fire"
+        },
+        {
           "rank": 9,
-          "title": "Harry Potter and the Prisoner of Azkaban"
+          "title": "Michael"
         },
         {
           "rank": 10,
-          "title": "Apocalypse Z: New World"
+          "title": "Harry Potter and the Prisoner of Azkaban"
         }
       ]
     },
@@ -92,43 +92,43 @@
       "series": [
         {
           "rank": 1,
-          "title": "City of God: The Fight Rages On"
-        },
-        {
-          "rank": 2,
-          "title": "MasterChef: Professionals (BR)"
-        },
-        {
-          "rank": 3,
-          "title": "Aeroporto: Área Restrita"
-        },
-        {
-          "rank": 4,
           "title": "The Gilded Age"
         },
         {
-          "rank": 5,
-          "title": "Georgie & Mandy's First Marriage"
+          "rank": 2,
+          "title": "City of God: The Fight Rages On"
         },
         {
-          "rank": 6,
-          "title": "90 Day Fiancé: Before the 90 Days"
+          "rank": 3,
+          "title": "MasterChef: Professionals (BR)"
         },
         {
-          "rank": 7,
+          "rank": 4,
           "title": "La Promesa"
         },
         {
+          "rank": 5,
+          "title": "Aeroporto: Área Restrita"
+        },
+        {
+          "rank": 6,
+          "title": "Georgie & Mandy's First Marriage"
+        },
+        {
+          "rank": 7,
+          "title": "Next Level Chef"
+        },
+        {
           "rank": 8,
-          "title": "Naked and Afraid: Brazil"
+          "title": "Mother"
         },
         {
           "rank": 9,
-          "title": "War"
+          "title": "Naked and Afraid: Brazil"
         },
         {
           "rank": 10,
-          "title": "Dragon Ball Super: Beerus"
+          "title": "90 Day Fiancé: Before the 90 Days"
         }
       ],
       "movies": [
@@ -150,19 +150,19 @@
         },
         {
           "rank": 5,
-          "title": "Envy"
-        },
-        {
-          "rank": 6,
-          "title": "The Pout-Pout Fish"
-        },
-        {
-          "rank": 7,
           "title": "White Chicks"
         },
         {
+          "rank": 6,
+          "title": "Envy"
+        },
+        {
+          "rank": 7,
+          "title": "The Pout-Pout Fish"
+        },
+        {
           "rank": 8,
-          "title": "Triple 9"
+          "title": "Spider-Man: Homecoming"
         },
         {
           "rank": 9,
@@ -170,7 +170,7 @@
         },
         {
           "rank": 10,
-          "title": "Spider-Man: Homecoming"
+          "title": "Triple 9"
         }
       ]
     },
@@ -190,11 +190,11 @@
         },
         {
           "rank": 4,
-          "title": "Dexter: Resurrection"
+          "title": "MobLand"
         },
         {
           "rank": 5,
-          "title": "MobLand"
+          "title": "Dexter: Resurrection"
         },
         {
           "rank": 6,
@@ -214,7 +214,7 @@
         },
         {
           "rank": 10,
-          "title": "Criminal Minds"
+          "title": "Lioness"
         }
       ],
       "movies": [
@@ -232,15 +232,15 @@
         },
         {
           "rank": 4,
-          "title": "Scary Movie"
-        },
-        {
-          "rank": 5,
           "title": "Off the Grid"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Exit Protocol"
+        },
+        {
+          "rank": 6,
+          "title": "Scary Movie"
         },
         {
           "rank": 7,
@@ -248,15 +248,15 @@
         },
         {
           "rank": 8,
-          "title": "The Bayou"
+          "title": "The Last Stand of Ellen Cole"
         },
         {
           "rank": 9,
-          "title": "A Score to Settle"
+          "title": "The Bayou"
         },
         {
           "rank": 10,
-          "title": "Top Gun: Maverick"
+          "title": "A Score to Settle"
         }
       ]
     },
@@ -284,15 +284,15 @@
         },
         {
           "rank": 6,
-          "title": "Brothers"
-        },
-        {
-          "rank": 7,
           "title": "Slow Horses"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Stick"
+        },
+        {
+          "rank": 8,
+          "title": "Brothers"
         },
         {
           "rank": 9,
@@ -318,11 +318,11 @@
         },
         {
           "rank": 4,
-          "title": "F1"
+          "title": "Snoopy Presents: 12 Days of Snoopy"
         },
         {
           "rank": 5,
-          "title": "Snoopy Presents: 12 Days of Snoopy"
+          "title": "F1"
         },
         {
           "rank": 6,
@@ -342,7 +342,7 @@
         },
         {
           "rank": 10,
-          "title": "Being Heumann"
+          "title": "A Charlie Brown Christmas"
         }
       ]
     },
@@ -362,11 +362,11 @@
         },
         {
           "rank": 4,
-          "title": "Outlander: Blood of My Blood"
+          "title": "VisionQuest"
         },
         {
           "rank": 5,
-          "title": "VisionQuest"
+          "title": "Outlander: Blood of My Blood"
         },
         {
           "rank": 6,
@@ -400,7 +400,7 @@
         },
         {
           "rank": 3,
-          "title": "Moana"
+          "title": "Spider-Man: No Way Home"
         },
         {
           "rank": 4,
@@ -408,11 +408,11 @@
         },
         {
           "rank": 5,
-          "title": "Spider-Man: No Way Home"
+          "title": "Moana"
         },
         {
           "rank": 6,
-          "title": "The Fantastic 4: First Steps"
+          "title": "The Avengers"
         },
         {
           "rank": 7,
@@ -420,15 +420,15 @@
         },
         {
           "rank": 8,
-          "title": "X-Men"
+          "title": "The Fantastic 4: First Steps"
         },
         {
           "rank": 9,
-          "title": "Home Alone 2: Lost in New York"
+          "title": "X-Men"
         },
         {
           "rank": 10,
-          "title": "The Avengers"
+          "title": "Deadpool & Wolverine"
         }
       ]
     }
