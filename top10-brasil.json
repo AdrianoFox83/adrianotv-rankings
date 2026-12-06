@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:43:22.120Z",
+  "updated": "2026-12-06T17:38:55.938Z",
   "source": "FlixPatrol via FlareSolverr",
   "providers": {
     "prime": {
@@ -22,11 +22,11 @@
         },
         {
           "rank": 5,
-          "title": "Campus Drivers"
+          "title": "See"
         },
         {
           "rank": 6,
-          "title": "Nine to Six"
+          "title": "Campus Drivers"
         },
         {
           "rank": 7,
@@ -34,15 +34,15 @@
         },
         {
           "rank": 8,
-          "title": "Off Campus"
+          "title": "Nine to Six"
         },
         {
           "rank": 9,
-          "title": "Reacher"
+          "title": "Off Campus"
         },
         {
           "rank": 10,
-          "title": "The Terminal List"
+          "title": "Reacher"
         }
       ],
       "movies": [
@@ -56,15 +56,15 @@
         },
         {
           "rank": 3,
-          "title": "The Hunger Games: Catching Fire"
-        },
-        {
-          "rank": 4,
           "title": "Alarum"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Perfect Liars"
+        },
+        {
+          "rank": 5,
+          "title": "The Hunger Games: Catching Fire"
         },
         {
           "rank": 6,
@@ -72,15 +72,15 @@
         },
         {
           "rank": 7,
-          "title": "The Mongoose"
-        },
-        {
-          "rank": 8,
           "title": "The Hunger Games: Mockingjay - Part 1"
         },
         {
+          "rank": 8,
+          "title": "The Mongoose"
+        },
+        {
           "rank": 9,
-          "title": "Drive - The Pretenders"
+          "title": "The Hunger Games: Mockingjay - Part 2"
         },
         {
           "rank": 10,
@@ -92,7 +92,7 @@
       "series": [
         {
           "rank": 1,
-          "title": "Georgie & Mandy's First Marriage"
+          "title": "MasterChef: Professionals (BR)"
         },
         {
           "rank": 2,
@@ -100,11 +100,11 @@
         },
         {
           "rank": 3,
-          "title": "City of God: The Fight Rages On"
+          "title": "Georgie & Mandy's First Marriage"
         },
         {
           "rank": 4,
-          "title": "MasterChef: Professionals (BR)"
+          "title": "City of God: The Fight Rages On"
         },
         {
           "rank": 5,
@@ -116,19 +116,19 @@
         },
         {
           "rank": 7,
-          "title": "Line of Fire"
+          "title": "Dragon Ball Super: Beerus"
         },
         {
           "rank": 8,
-          "title": "Mother"
+          "title": "Line of Fire"
         },
         {
           "rank": 9,
-          "title": "Leyla"
+          "title": "Bake Off Brasil: Mão na Massa"
         },
         {
           "rank": 10,
-          "title": "Harry Potter: Wizards of Baking"
+          "title": "Mother"
         }
       ],
       "movies": [
@@ -138,27 +138,27 @@
         },
         {
           "rank": 2,
-          "title": "The End of Oak Street"
+          "title": "Breeder"
         },
         {
           "rank": 3,
-          "title": "Anaconda"
+          "title": "The End of Oak Street"
         },
         {
           "rank": 4,
-          "title": "Hotel Transylvania 3: Summer Vacation"
+          "title": "Anaconda"
         },
         {
           "rank": 5,
-          "title": "White Chicks"
+          "title": "Hotel Transylvania 3: Summer Vacation"
         },
         {
           "rank": 6,
-          "title": "Insidious: Out of the Further"
+          "title": "White Chicks"
         },
         {
           "rank": 7,
-          "title": "The Breadwinner"
+          "title": "Insidious: Out of the Further"
         },
         {
           "rank": 8,
@@ -166,11 +166,11 @@
         },
         {
           "rank": 9,
-          "title": "Argo"
+          "title": "Insidious: The Last Key"
         },
         {
           "rank": 10,
-          "title": "Envy"
+          "title": "Argo"
         }
       ]
     },
@@ -178,7 +178,7 @@
       "series": [
         {
           "rank": 1,
-          "title": "Dexter: Resurrection"
+          "title": "UFC Fight Night"
         },
         {
           "rank": 2,
@@ -186,11 +186,11 @@
         },
         {
           "rank": 3,
-          "title": "Dexter"
+          "title": "Dexter: Resurrection"
         },
         {
           "rank": 4,
-          "title": "South Park"
+          "title": "Dexter"
         },
         {
           "rank": 5,
@@ -198,23 +198,23 @@
         },
         {
           "rank": 6,
-          "title": "Marshals"
+          "title": "South Park"
         },
         {
           "rank": 7,
-          "title": "Ghosts"
+          "title": "Marshals"
         },
         {
           "rank": 8,
-          "title": "Criminal Minds"
+          "title": "Ghosts"
         },
         {
           "rank": 9,
-          "title": "SpongeBob SquarePants"
+          "title": "Lioness"
         },
         {
           "rank": 10,
-          "title": "Lioness"
+          "title": "Yellowstone"
         }
       ],
       "movies": [
@@ -232,11 +232,11 @@
         },
         {
           "rank": 4,
-          "title": "Off the Grid"
+          "title": "Scary Movie"
         },
         {
           "rank": 5,
-          "title": "Scary Movie"
+          "title": "Off the Grid"
         },
         {
           "rank": 6,
@@ -244,19 +244,19 @@
         },
         {
           "rank": 7,
-          "title": "Top Gun: Maverick"
+          "title": "A Score to Settle"
         },
         {
           "rank": 8,
-          "title": "The Bayou"
+          "title": "The Last Stand of Ellen Cole"
         },
         {
           "rank": 9,
-          "title": "Hungria: A Escolha de um Sonho"
+          "title": "Top Gun: Maverick"
         },
         {
           "rank": 10,
-          "title": "Exit 8"
+          "title": "Hungria: A Escolha de um Sonho"
         }
       ]
     },
@@ -272,27 +272,27 @@
         },
         {
           "rank": 3,
-          "title": "Ted Lasso"
-        },
-        {
-          "rank": 4,
           "title": "Bad Monkey"
         },
         {
-          "rank": 5,
-          "title": "Stick"
+          "rank": 4,
+          "title": "Ted Lasso"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Silo"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "Dark Matter"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Slow Horses"
+        },
+        {
+          "rank": 8,
+          "title": "Stick"
         },
         {
           "rank": 9,
@@ -314,11 +314,11 @@
         },
         {
           "rank": 3,
-          "title": "Mayday"
+          "title": "Wolfs"
         },
         {
           "rank": 4,
-          "title": "Wolfs"
+          "title": "Mayday"
         },
         {
           "rank": 5,
@@ -326,11 +326,11 @@
         },
         {
           "rank": 6,
-          "title": "Snoopy Presents: 12 Days of Snoopy"
+          "title": "Fountain of Youth"
         },
         {
           "rank": 7,
-          "title": "Fountain of Youth"
+          "title": "Snoopy Presents: 12 Days of Snoopy"
         },
         {
           "rank": 8,
@@ -338,11 +338,11 @@
         },
         {
           "rank": 9,
-          "title": "The Gorge"
+          "title": "Tenzing"
         },
         {
           "rank": 10,
-          "title": "Tenzing"
+          "title": "The Gorge"
         }
       ]
     },
@@ -354,35 +354,35 @@
         },
         {
           "rank": 2,
-          "title": "The Remarried Empress"
+          "title": "Tokyo Revengers"
         },
         {
           "rank": 3,
-          "title": "VisionQuest"
+          "title": "The Remarried Empress"
         },
         {
           "rank": 4,
-          "title": "Loki"
+          "title": "The Perfect Lie"
         },
         {
           "rank": 5,
-          "title": "Merry Berry Love"
+          "title": "Loki"
         },
         {
           "rank": 6,
-          "title": "The Kardashians"
+          "title": "VisionQuest"
         },
         {
           "rank": 7,
-          "title": "All's Fair"
+          "title": "Coven Academy"
         },
         {
           "rank": 8,
-          "title": "Phony"
+          "title": "Merry Berry Love"
         },
         {
           "rank": 9,
-          "title": "Outlander: Blood of My Blood"
+          "title": "All's Fair"
         },
         {
           "rank": 10,
@@ -412,15 +412,15 @@
         },
         {
           "rank": 6,
-          "title": "Spider-Man: No Way Home"
-        },
-        {
-          "rank": 7,
           "title": "Home Alone"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Despicable Me 2"
+        },
+        {
+          "rank": 8,
+          "title": "Spider-Man: No Way Home"
         },
         {
           "rank": 9,
@@ -428,7 +428,7 @@
         },
         {
           "rank": 10,
-          "title": "Moana"
+          "title": "Thunderbolts*"
         }
       ]
     }
