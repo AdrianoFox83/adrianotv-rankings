@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:27:34.541Z",
+  "updated": "2026-12-08T21:07:47.422Z",
   "source": "FlixPatrol via FlareSolverr",
   "providers": {
     "prime": {
@@ -30,11 +30,11 @@
         },
         {
           "rank": 7,
-          "title": "Love in Disguise"
+          "title": "Off Campus"
         },
         {
           "rank": 8,
-          "title": "Off Campus"
+          "title": "Love in Disguise"
         },
         {
           "rank": 9,
@@ -56,7 +56,7 @@
         },
         {
           "rank": 3,
-          "title": "Alarum"
+          "title": "Perfect Liars"
         },
         {
           "rank": 4,
@@ -64,7 +64,7 @@
         },
         {
           "rank": 5,
-          "title": "Perfect Liars"
+          "title": "Alarum"
         },
         {
           "rank": 6,
@@ -76,15 +76,15 @@
         },
         {
           "rank": 8,
-          "title": "The Mongoose"
-        },
-        {
-          "rank": 9,
           "title": "The Hunger Games: Mockingjay - Part 2"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Harry Potter and the Philosopher's Stone"
+        },
+        {
+          "rank": 10,
+          "title": "The Mongoose"
         }
       ]
     },
@@ -92,43 +92,43 @@
       "series": [
         {
           "rank": 1,
-          "title": "MasterChef: Professionals (BR)"
-        },
-        {
-          "rank": 2,
-          "title": "Aeroporto: Área Restrita"
-        },
-        {
-          "rank": 3,
           "title": "City of God: The Fight Rages On"
         },
         {
-          "rank": 4,
-          "title": "Georgie & Mandy's First Marriage"
+          "rank": 2,
+          "title": "MasterChef: Professionals (BR)"
         },
         {
-          "rank": 5,
+          "rank": 3,
           "title": "The Gilded Age"
         },
         {
+          "rank": 4,
+          "title": "Aeroporto: Área Restrita"
+        },
+        {
+          "rank": 5,
+          "title": "Georgie & Mandy's First Marriage"
+        },
+        {
           "rank": 6,
-          "title": "La Promesa"
+          "title": "90 Day Fiancé: Before the 90 Days"
         },
         {
           "rank": 7,
-          "title": "Line of Fire"
+          "title": "La Promesa"
         },
         {
           "rank": 8,
-          "title": "Dragon Ball Super: Beerus"
+          "title": "Line of Fire"
         },
         {
           "rank": 9,
-          "title": "Bake Off Brasil: Mão na Massa"
+          "title": "Dragon Ball Super: Beerus"
         },
         {
           "rank": 10,
-          "title": "Mother"
+          "title": "Bake Off Brasil: Mão na Massa"
         }
       ],
       "movies": [
@@ -146,19 +146,19 @@
         },
         {
           "rank": 4,
-          "title": "Hotel Transylvania 3: Summer Vacation"
-        },
-        {
-          "rank": 5,
           "title": "Anaconda"
         },
         {
+          "rank": 5,
+          "title": "Hotel Transylvania 3: Summer Vacation"
+        },
+        {
           "rank": 6,
-          "title": "Insidious: Out of the Further"
+          "title": "Dune"
         },
         {
           "rank": 7,
-          "title": "Hanna"
+          "title": "Insidious: Out of the Further"
         },
         {
           "rank": 8,
@@ -166,11 +166,11 @@
         },
         {
           "rank": 9,
-          "title": "Dune"
+          "title": "Hanna"
         },
         {
           "rank": 10,
-          "title": "Insidious: The Last Key"
+          "title": "Dune: Part Two"
         }
       ]
     },
@@ -186,19 +186,19 @@
         },
         {
           "rank": 3,
-          "title": "Dexter: Resurrection"
-        },
-        {
-          "rank": 4,
           "title": "South Park"
         },
         {
+          "rank": 4,
+          "title": "Marshals"
+        },
+        {
           "rank": 5,
-          "title": "MobLand"
+          "title": "Dexter: Resurrection"
         },
         {
           "rank": 6,
-          "title": "UFC Fight Night"
+          "title": "MobLand"
         },
         {
           "rank": 7,
@@ -206,37 +206,37 @@
         },
         {
           "rank": 8,
-          "title": "Criminal Minds"
+          "title": "Ghosts"
         },
         {
           "rank": 9,
-          "title": "Marshals"
+          "title": "Criminal Minds"
         },
         {
           "rank": 10,
-          "title": "Yellowstone"
+          "title": "Everybody Hates Chris"
         }
       ],
       "movies": [
         {
           "rank": 1,
-          "title": "Drive Through Fire"
-        },
-        {
-          "rank": 2,
           "title": "Oscar Shaw"
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Thieves Highway"
         },
         {
+          "rank": 3,
+          "title": "Drive Through Fire"
+        },
+        {
           "rank": 4,
-          "title": "Scary Movie"
+          "title": "Off the Grid"
         },
         {
           "rank": 5,
-          "title": "Off the Grid"
+          "title": "Scary Movie"
         },
         {
           "rank": 6,
@@ -248,15 +248,15 @@
         },
         {
           "rank": 8,
-          "title": "The Last Stand of Ellen Cole"
-        },
-        {
-          "rank": 9,
           "title": "Top Gun: Maverick"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "A Score to Settle"
+        },
+        {
+          "rank": 10,
+          "title": "The Bayou"
         }
       ]
     },
@@ -296,11 +296,11 @@
         },
         {
           "rank": 9,
-          "title": "Widow's Bay"
+          "title": "Severance"
         },
         {
           "rank": 10,
-          "title": "Severance"
+          "title": "Widow's Bay"
         }
       ],
       "movies": [
@@ -322,15 +322,15 @@
         },
         {
           "rank": 5,
-          "title": "Mayday"
-        },
-        {
-          "rank": 6,
           "title": "F1"
         },
         {
+          "rank": 6,
+          "title": "Mayday"
+        },
+        {
           "rank": 7,
-          "title": "The Gorge"
+          "title": "Snoopy Presents: 12 Days of Snoopy"
         },
         {
           "rank": 8,
@@ -338,11 +338,11 @@
         },
         {
           "rank": 9,
-          "title": "Snoopy Presents: 12 Days of Snoopy"
+          "title": "The Gorge"
         },
         {
           "rank": 10,
-          "title": "Tenzing"
+          "title": "A Charlie Brown Christmas"
         }
       ]
     },
@@ -354,7 +354,7 @@
         },
         {
           "rank": 2,
-          "title": "The Remarried Empress"
+          "title": "The Voice Brasil"
         },
         {
           "rank": 3,
@@ -362,7 +362,7 @@
         },
         {
           "rank": 4,
-          "title": "The Perfect Lie"
+          "title": "The Remarried Empress"
         },
         {
           "rank": 5,
@@ -378,15 +378,15 @@
         },
         {
           "rank": 8,
-          "title": "Merry Berry Love"
-        },
-        {
-          "rank": 9,
           "title": "Perfect Crown"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Outlander: Blood of My Blood"
+        },
+        {
+          "rank": 10,
+          "title": "The Perfect Lie"
         }
       ],
       "movies": [
@@ -400,11 +400,11 @@
         },
         {
           "rank": 3,
-          "title": "Minions"
+          "title": "Home Alone"
         },
         {
           "rank": 4,
-          "title": "Home Alone"
+          "title": "Minions"
         },
         {
           "rank": 5,
@@ -412,7 +412,7 @@
         },
         {
           "rank": 6,
-          "title": "Despicable Me 3"
+          "title": "Thunderbolts*"
         },
         {
           "rank": 7,
@@ -420,15 +420,15 @@
         },
         {
           "rank": 8,
-          "title": "Thunderbolts*"
+          "title": "X-Men"
         },
         {
           "rank": 9,
-          "title": "Toy Story 5"
+          "title": "Despicable Me 3"
         },
         {
           "rank": 10,
-          "title": "X-Men"
+          "title": "Toy Story 5"
         }
       ]
     }
