@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-09T23:52:21.419Z",
+  "updated": "2026-12-11T02:18:17.252Z",
   "source": "FlixPatrol via FlareSolverr",
   "providers": {
     "prime": {
       "series": [
         {
           "rank": 1,
-          "title": "The Chosen"
+          "title": "Maxton Hall - The World Between Us"
         },
         {
           "rank": 2,
-          "title": "The Lord of the Rings: The Rings of Power"
+          "title": "The Chosen"
         },
         {
           "rank": 3,
-          "title": "Blade Runner 2099"
+          "title": "The Lord of the Rings: The Rings of Power"
         },
         {
           "rank": 4,
-          "title": "See"
+          "title": "Blade Runner 2099"
         },
         {
           "rank": 5,
-          "title": "Campus Drivers"
-        },
-        {
-          "rank": 6,
-          "title": "The Walking Dead: Dead City"
-        },
-        {
-          "rank": 7,
-          "title": "Off Campus"
-        },
-        {
-          "rank": 8,
-          "title": "Love in Disguise"
-        },
-        {
-          "rank": 9,
           "title": "Nine to Six"
         },
         {
+          "rank": 6,
+          "title": "See"
+        },
+        {
+          "rank": 7,
+          "title": "Campus Drivers"
+        },
+        {
+          "rank": 8,
+          "title": "The Walking Dead: Dead City"
+        },
+        {
+          "rank": 9,
+          "title": "Off Campus"
+        },
+        {
           "rank": 10,
-          "title": "Reacher"
+          "title": "Love in Disguise"
         }
       ],
       "movies": [
@@ -56,7 +56,7 @@
         },
         {
           "rank": 3,
-          "title": "Perfect Liars"
+          "title": "Alarum"
         },
         {
           "rank": 4,
@@ -64,27 +64,27 @@
         },
         {
           "rank": 5,
-          "title": "Alarum"
+          "title": "Perfect Liars"
         },
         {
           "rank": 6,
-          "title": "The Hunger Games: Catching Fire"
+          "title": "Christmas Under the Lights"
         },
         {
           "rank": 7,
-          "title": "The Hunger Games: Mockingjay - Part 1"
+          "title": "The Hunger Games: Catching Fire"
         },
         {
           "rank": 8,
-          "title": "The Hunger Games: Mockingjay - Part 2"
-        },
-        {
-          "rank": 9,
           "title": "Harry Potter and the Philosopher's Stone"
         },
         {
+          "rank": 9,
+          "title": "The Hunger Games: Mockingjay - Part 1"
+        },
+        {
           "rank": 10,
-          "title": "The Mongoose"
+          "title": "How the Grinch Stole Christmas"
         }
       ]
     },
@@ -92,11 +92,11 @@
       "series": [
         {
           "rank": 1,
-          "title": "City of God: The Fight Rages On"
+          "title": "Aeroporto: Área Restrita"
         },
         {
           "rank": 2,
-          "title": "The Gilded Age"
+          "title": "City of God: The Fight Rages On"
         },
         {
           "rank": 3,
@@ -104,11 +104,11 @@
         },
         {
           "rank": 4,
-          "title": "La Promesa"
+          "title": "The Gilded Age"
         },
         {
           "rank": 5,
-          "title": "Aeroporto: Área Restrita"
+          "title": "La Promesa"
         },
         {
           "rank": 6,
@@ -116,11 +116,11 @@
         },
         {
           "rank": 7,
-          "title": "Mother"
+          "title": "Deadliest Catch"
         },
         {
           "rank": 8,
-          "title": "Next Level Chef"
+          "title": "Mother"
         },
         {
           "rank": 9,
@@ -128,7 +128,7 @@
         },
         {
           "rank": 10,
-          "title": "90 Day Fiancé: Before the 90 Days"
+          "title": "A Knight of the Seven Kingdoms"
         }
       ],
       "movies": [
@@ -154,23 +154,23 @@
         },
         {
           "rank": 6,
-          "title": "White Chicks"
-        },
-        {
-          "rank": 7,
           "title": "Dune"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Insidious: Out of the Further"
         },
         {
+          "rank": 8,
+          "title": "White Chicks"
+        },
+        {
           "rank": 9,
-          "title": "Hanna"
+          "title": "Dune: Part Two"
         },
         {
           "rank": 10,
-          "title": "Dune: Part Two"
+          "title": "Hanna"
         }
       ]
     },
@@ -182,7 +182,7 @@
         },
         {
           "rank": 2,
-          "title": "Tulsa King"
+          "title": "SpongeBob SquarePants"
         },
         {
           "rank": 3,
@@ -190,73 +190,73 @@
         },
         {
           "rank": 4,
-          "title": "MobLand"
+          "title": "Tulsa King"
         },
         {
           "rank": 5,
-          "title": "Dexter: Resurrection"
-        },
-        {
-          "rank": 6,
-          "title": "Marshals"
-        },
-        {
-          "rank": 7,
           "title": "Ghosts"
         },
         {
-          "rank": 8,
-          "title": "SpongeBob SquarePants"
+          "rank": 6,
+          "title": "Everybody Hates Chris"
         },
         {
-          "rank": 9,
+          "rank": 7,
+          "title": "MobLand"
+        },
+        {
+          "rank": 8,
           "title": "Criminal Minds"
         },
         {
+          "rank": 9,
+          "title": "Dexter: Resurrection"
+        },
+        {
           "rank": 10,
-          "title": "Everybody Hates Chris"
+          "title": "Marshals"
         }
       ],
       "movies": [
         {
           "rank": 1,
-          "title": "Oscar Shaw"
-        },
-        {
-          "rank": 2,
           "title": "Drive Through Fire"
         },
         {
+          "rank": 2,
+          "title": "Oscar Shaw"
+        },
+        {
           "rank": 3,
-          "title": "Thieves Highway"
-        },
-        {
-          "rank": 4,
-          "title": "Off the Grid"
-        },
-        {
-          "rank": 5,
-          "title": "Scary Movie"
-        },
-        {
-          "rank": 6,
           "title": "Exit Protocol"
         },
         {
-          "rank": 7,
+          "rank": 4,
+          "title": "Thieves Highway"
+        },
+        {
+          "rank": 5,
+          "title": "A Score to Settle"
+        },
+        {
+          "rank": 6,
           "title": "Top Gun: Maverick"
         },
         {
+          "rank": 7,
+          "title": "Off the Grid"
+        },
+        {
           "rank": 8,
-          "title": "The Last Stand of Ellen Cole"
+          "title": "Scary Movie"
         },
         {
           "rank": 9,
-          "title": "The Bayou"
+          "title": "Paradise City"
         },
         {
           "rank": 10,
-          "title": "A Score to Settle"
+          "title": "South Park: The End Of Obesity"
         }
       ]
     },
@@ -276,27 +276,27 @@
         },
         {
           "rank": 4,
-          "title": "Ted Lasso"
+          "title": "Stick"
         },
         {
           "rank": 5,
-          "title": "Silo"
-        },
-        {
-          "rank": 6,
           "title": "Presumed Innocent"
         },
         {
+          "rank": 6,
+          "title": "Ted Lasso"
+        },
+        {
           "rank": 7,
-          "title": "Slow Horses"
+          "title": "Silo"
         },
         {
           "rank": 8,
-          "title": "Dark Matter"
+          "title": "Slow Horses"
         },
         {
           "rank": 9,
-          "title": "Stick"
+          "title": "Dark Matter"
         },
         {
           "rank": 10,
@@ -318,27 +318,27 @@
         },
         {
           "rank": 4,
-          "title": "Fountain of Youth"
-        },
-        {
-          "rank": 5,
           "title": "F1"
         },
         {
+          "rank": 5,
+          "title": "Fountain of Youth"
+        },
+        {
           "rank": 6,
-          "title": "Mayday"
-        },
-        {
-          "rank": 7,
-          "title": "Matchbox the Movie"
-        },
-        {
-          "rank": 8,
           "title": "Snoopy Presents: 12 Days of Snoopy"
         },
         {
-          "rank": 9,
+          "rank": 7,
+          "title": "Mayday"
+        },
+        {
+          "rank": 8,
           "title": "The Gorge"
+        },
+        {
+          "rank": 9,
+          "title": "Matchbox the Movie"
         },
         {
           "rank": 10,
@@ -354,39 +354,39 @@
         },
         {
           "rank": 2,
-          "title": "Loki"
+          "title": "Merry Berry Love"
         },
         {
           "rank": 3,
-          "title": "Only Murders in the Building"
+          "title": "Loki"
         },
         {
           "rank": 4,
-          "title": "The Remarried Empress"
-        },
-        {
-          "rank": 5,
           "title": "VisionQuest"
         },
         {
+          "rank": 5,
+          "title": "The Remarried Empress"
+        },
+        {
           "rank": 6,
-          "title": "The Voice Brasil"
+          "title": "Only Murders in the Building"
         },
         {
           "rank": 7,
-          "title": "Coven Academy"
+          "title": "The Voice Brasil"
         },
         {
           "rank": 8,
-          "title": "Perfect Crown"
+          "title": "Dragon Ball Super: Beerus"
         },
         {
           "rank": 9,
-          "title": "Tokyo Revengers"
+          "title": "Coven Academy"
         },
         {
           "rank": 10,
-          "title": "Merry Berry Love"
+          "title": "Perfect Crown"
         }
       ],
       "movies": [
@@ -408,27 +408,27 @@
         },
         {
           "rank": 5,
-          "title": "X-Men"
-        },
-        {
-          "rank": 6,
           "title": "Avengers: Infinity War"
         },
         {
-          "rank": 7,
-          "title": "Toy Story 5"
+          "rank": 6,
+          "title": "X-Men"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Minions"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "The Avengers"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Despicable Me 3"
+        },
+        {
+          "rank": 10,
+          "title": "Toy Story 5"
         }
       ]
     }
