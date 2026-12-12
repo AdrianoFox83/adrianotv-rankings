@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T02:18:17.252Z",
+  "updated": "2026-12-12T02:07:25.861Z",
   "source": "FlixPatrol via FlareSolverr",
   "providers": {
     "prime": {
@@ -64,11 +64,11 @@
         },
         {
           "rank": 5,
-          "title": "Perfect Liars"
+          "title": "Christmas Under the Lights"
         },
         {
           "rank": 6,
-          "title": "Christmas Under the Lights"
+          "title": "Perfect Liars"
         },
         {
           "rank": 7,
@@ -84,7 +84,7 @@
         },
         {
           "rank": 10,
-          "title": "How the Grinch Stole Christmas"
+          "title": "Harry Potter and the Prisoner of Azkaban"
         }
       ]
     },
@@ -146,11 +146,11 @@
         },
         {
           "rank": 4,
-          "title": "Anaconda"
+          "title": "Hotel Transylvania 3: Summer Vacation"
         },
         {
           "rank": 5,
-          "title": "Hotel Transylvania 3: Summer Vacation"
+          "title": "Anaconda"
         },
         {
           "rank": 6,
@@ -158,7 +158,7 @@
         },
         {
           "rank": 7,
-          "title": "Insidious: Out of the Further"
+          "title": "The Night Before"
         },
         {
           "rank": 8,
@@ -170,7 +170,7 @@
         },
         {
           "rank": 10,
-          "title": "Hanna"
+          "title": "Insidious: Out of the Further"
         }
       ]
     },
@@ -178,85 +178,85 @@
       "series": [
         {
           "rank": 1,
-          "title": "South Park"
-        },
-        {
-          "rank": 2,
-          "title": "SpongeBob SquarePants"
-        },
-        {
-          "rank": 3,
-          "title": "Dexter"
-        },
-        {
-          "rank": 4,
           "title": "Tulsa King"
         },
         {
-          "rank": 5,
-          "title": "Ghosts"
+          "rank": 2,
+          "title": "Dexter"
         },
         {
-          "rank": 6,
-          "title": "Everybody Hates Chris"
+          "rank": 3,
+          "title": "South Park"
         },
         {
-          "rank": 7,
+          "rank": 4,
           "title": "MobLand"
         },
         {
-          "rank": 8,
-          "title": "Criminal Minds"
-        },
-        {
-          "rank": 9,
+          "rank": 5,
           "title": "Dexter: Resurrection"
         },
         {
-          "rank": 10,
+          "rank": 6,
+          "title": "Ghosts"
+        },
+        {
+          "rank": 7,
+          "title": "SpongeBob SquarePants"
+        },
+        {
+          "rank": 8,
           "title": "Marshals"
+        },
+        {
+          "rank": 9,
+          "title": "Criminal Minds"
+        },
+        {
+          "rank": 10,
+          "title": "CSI: Crime Scene Investigation"
         }
       ],
       "movies": [
         {
           "rank": 1,
-          "title": "Drive Through Fire"
-        },
-        {
-          "rank": 2,
           "title": "Oscar Shaw"
         },
         {
-          "rank": 3,
-          "title": "Exit Protocol"
-        },
-        {
-          "rank": 4,
+          "rank": 2,
           "title": "Thieves Highway"
         },
         {
-          "rank": 5,
-          "title": "A Score to Settle"
+          "rank": 3,
+          "title": "Drive Through Fire"
         },
         {
-          "rank": 6,
-          "title": "Top Gun: Maverick"
-        },
-        {
-          "rank": 7,
+          "rank": 4,
           "title": "Off the Grid"
         },
         {
-          "rank": 8,
+          "rank": 5,
           "title": "Scary Movie"
         },
         {
+          "rank": 6,
+          "title": "The Last Stand of Ellen Cole"
+        },
+        {
+          "rank": 7,
+          "title": "Top Gun: Maverick"
+        },
+        {
+          "rank": 8,
+          "title": "Exit Protocol"
+        },
+        {
           "rank": 9,
-          "title": "Paradise City"
+          "title": "A Score to Settle"
         },
         {
           "rank": 10,
-          "title": "South Park: The End Of Obesity"
+          "title": "The Bayou"
         }
       ]
     },
@@ -276,31 +276,31 @@
         },
         {
           "rank": 4,
-          "title": "Stick"
-        },
-        {
-          "rank": 5,
-          "title": "Presumed Innocent"
-        },
-        {
-          "rank": 6,
           "title": "Ted Lasso"
         },
         {
-          "rank": 7,
+          "rank": 5,
           "title": "Silo"
         },
         {
-          "rank": 8,
+          "rank": 6,
+          "title": "Stick"
+        },
+        {
+          "rank": 7,
           "title": "Slow Horses"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Dark Matter"
         },
         {
+          "rank": 9,
+          "title": "Presumed Innocent"
+        },
+        {
           "rank": 10,
-          "title": "Severance"
+          "title": "See"
         }
       ],
       "movies": [
@@ -314,15 +314,15 @@
         },
         {
           "rank": 3,
-          "title": "Wolfs"
-        },
-        {
-          "rank": 4,
           "title": "F1"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Fountain of Youth"
+        },
+        {
+          "rank": 5,
+          "title": "Wolfs"
         },
         {
           "rank": 6,
