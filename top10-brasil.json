@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-14T00:29:09.554Z",
+  "updated": "2026-12-15T06:04:32.053Z",
   "source": "FlixPatrol via FlareSolverr",
   "providers": {
     "prime": {
       "series": [
         {
           "rank": 1,
-          "title": "Maxton Hall - The World Between Us"
+          "title": "The Chosen"
         },
         {
           "rank": 2,
-          "title": "The Chosen"
+          "title": "Maxton Hall - The World Between Us"
         },
         {
           "rank": 3,
@@ -22,15 +22,15 @@
         },
         {
           "rank": 5,
-          "title": "Nine to Six"
-        },
-        {
-          "rank": 6,
           "title": "Campus Drivers"
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "See"
+        },
+        {
+          "rank": 7,
+          "title": "Nine to Six"
         },
         {
           "rank": 8,
@@ -42,7 +42,7 @@
         },
         {
           "rank": 10,
-          "title": "Love in Disguise"
+          "title": "Reacher"
         }
       ],
       "movies": [
@@ -60,31 +60,31 @@
         },
         {
           "rank": 4,
-          "title": "Alarum"
-        },
-        {
-          "rank": 5,
-          "title": "Obsession"
-        },
-        {
-          "rank": 6,
-          "title": "Kalakal"
-        },
-        {
-          "rank": 7,
-          "title": "Christmas Under the Lights"
-        },
-        {
-          "rank": 8,
           "title": "The Invite"
         },
         {
+          "rank": 5,
+          "title": "You, Me & Tuscany"
+        },
+        {
+          "rank": 6,
+          "title": "Alarum"
+        },
+        {
+          "rank": 7,
+          "title": "Obsession"
+        },
+        {
+          "rank": 8,
+          "title": "Kalakal"
+        },
+        {
           "rank": 9,
-          "title": "Harry Potter and the Philosopher's Stone"
+          "title": "The Mongoose"
         },
         {
           "rank": 10,
-          "title": "The Hunger Games: Catching Fire"
+          "title": "Harry Potter and the Philosopher's Stone"
         }
       ]
     },
@@ -128,7 +128,7 @@
         },
         {
           "rank": 10,
-          "title": "Mother"
+          "title": "Georgie & Mandy's First Marriage"
         }
       ],
       "movies": [
@@ -142,35 +142,35 @@
         },
         {
           "rank": 3,
-          "title": "Breeder"
-        },
-        {
-          "rank": 4,
           "title": "Batman: Knightfall Part 1: Knightfall"
         },
         {
+          "rank": 4,
+          "title": "Breeder"
+        },
+        {
           "rank": 5,
-          "title": "Dune"
-        },
-        {
-          "rank": 6,
-          "title": "The End of Oak Street"
-        },
-        {
-          "rank": 7,
           "title": "The Whistler"
         },
         {
+          "rank": 6,
+          "title": "Dune"
+        },
+        {
+          "rank": 7,
+          "title": "The End of Oak Street"
+        },
+        {
           "rank": 8,
-          "title": "The Night Before"
+          "title": "Dune: Part Two"
         },
         {
           "rank": 9,
-          "title": "Anaconda"
+          "title": "The Night Before"
         },
         {
           "rank": 10,
-          "title": "Hotel Transylvania 3: Summer Vacation"
+          "title": "Anaconda"
         }
       ]
     },
@@ -178,27 +178,27 @@
       "series": [
         {
           "rank": 1,
-          "title": "UFC"
-        },
-        {
-          "rank": 2,
           "title": "Tulsa King"
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Dexter: Resurrection"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Dexter"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "South Park"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "MobLand"
+        },
+        {
+          "rank": 6,
+          "title": "UFC"
         },
         {
           "rank": 7,
@@ -206,29 +206,29 @@
         },
         {
           "rank": 8,
-          "title": "Marshals"
+          "title": "SpongeBob SquarePants"
         },
         {
           "rank": 9,
-          "title": "Criminal Minds"
+          "title": "Marshals"
         },
         {
           "rank": 10,
-          "title": "Yellowstone"
+          "title": "Criminal Minds"
         }
       ],
       "movies": [
         {
           "rank": 1,
-          "title": "Oscar Shaw"
-        },
-        {
-          "rank": 2,
           "title": "Scary Movie"
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Drive Through Fire"
+        },
+        {
+          "rank": 3,
+          "title": "Oscar Shaw"
         },
         {
           "rank": 4,
@@ -236,19 +236,19 @@
         },
         {
           "rank": 5,
-          "title": "Off the Grid"
-        },
-        {
-          "rank": 6,
           "title": "Top Gun: Maverick"
         },
         {
+          "rank": 6,
+          "title": "Off the Grid"
+        },
+        {
           "rank": 7,
-          "title": "Exit Protocol"
+          "title": "The Bayou"
         },
         {
           "rank": 8,
-          "title": "The Bayou"
+          "title": "Exit Protocol"
         },
         {
           "rank": 9,
@@ -276,11 +276,11 @@
         },
         {
           "rank": 4,
-          "title": "Timberlake"
+          "title": "Ted Lasso"
         },
         {
           "rank": 5,
-          "title": "Ted Lasso"
+          "title": "Timberlake"
         },
         {
           "rank": 6,
@@ -314,31 +314,31 @@
         },
         {
           "rank": 3,
-          "title": "F1"
-        },
-        {
-          "rank": 4,
           "title": "Fountain of Youth"
         },
         {
-          "rank": 5,
-          "title": "Snoopy Presents: 12 Days of Snoopy"
-        },
-        {
-          "rank": 6,
+          "rank": 4,
           "title": "Mayday"
         },
         {
+          "rank": 5,
+          "title": "F1"
+        },
+        {
+          "rank": 6,
+          "title": "Snoopy Presents: 12 Days of Snoopy"
+        },
+        {
           "rank": 7,
-          "title": "A Charlie Brown Christmas"
+          "title": "The Gorge"
         },
         {
           "rank": 8,
-          "title": "Wolfs"
+          "title": "A Charlie Brown Christmas"
         },
         {
           "rank": 9,
-          "title": "The Gorge"
+          "title": "Wolfs"
         },
         {
           "rank": 10,
