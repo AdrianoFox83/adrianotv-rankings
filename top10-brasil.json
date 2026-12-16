@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-15T06:04:32.053Z",
+  "updated": "2026-12-16T04:04:59.525Z",
   "source": "FlixPatrol via FlareSolverr",
   "providers": {
     "prime": {
       "series": [
         {
           "rank": 1,
-          "title": "The Chosen"
+          "title": "The Lord of the Rings: The Rings of Power"
         },
         {
           "rank": 2,
-          "title": "Maxton Hall - The World Between Us"
+          "title": "The Chosen"
         },
         {
           "rank": 3,
-          "title": "The Lord of the Rings: The Rings of Power"
+          "title": "Maxton Hall - The World Between Us"
         },
         {
           "rank": 4,
@@ -26,7 +26,7 @@
         },
         {
           "rank": 6,
-          "title": "See"
+          "title": "Off Campus"
         },
         {
           "rank": 7,
@@ -34,7 +34,7 @@
         },
         {
           "rank": 8,
-          "title": "Off Campus"
+          "title": "See"
         },
         {
           "rank": 9,
@@ -42,7 +42,7 @@
         },
         {
           "rank": 10,
-          "title": "Reacher"
+          "title": "Love in Disguise"
         }
       ],
       "movies": [
@@ -56,15 +56,15 @@
         },
         {
           "rank": 3,
-          "title": "Clashing Through the Snow"
+          "title": "You, Me & Tuscany"
         },
         {
           "rank": 4,
-          "title": "The Invite"
+          "title": "Clashing Through the Snow"
         },
         {
           "rank": 5,
-          "title": "You, Me & Tuscany"
+          "title": "The Invite"
         },
         {
           "rank": 6,
@@ -80,11 +80,11 @@
         },
         {
           "rank": 9,
-          "title": "The Mongoose"
+          "title": "Harry Potter and the Philosopher's Stone"
         },
         {
           "rank": 10,
-          "title": "Harry Potter and the Philosopher's Stone"
+          "title": "Harry Potter and the Prisoner of Azkaban"
         }
       ]
     },
@@ -92,39 +92,39 @@
       "series": [
         {
           "rank": 1,
-          "title": "MasterChef: Professionals (BR)"
-        },
-        {
-          "rank": 2,
-          "title": "Aeroporto: Área Restrita"
-        },
-        {
-          "rank": 3,
-          "title": "The Wonderfully Weird World of Gumball"
-        },
-        {
-          "rank": 4,
           "title": "City of God: The Fight Rages On"
         },
         {
-          "rank": 5,
+          "rank": 2,
+          "title": "MasterChef: Professionals (BR)"
+        },
+        {
+          "rank": 3,
           "title": "The Gilded Age"
         },
         {
+          "rank": 4,
+          "title": "Aeroporto: Área Restrita"
+        },
+        {
+          "rank": 5,
+          "title": "The Wonderfully Weird World of Gumball"
+        },
+        {
           "rank": 6,
-          "title": "La Promesa"
+          "title": "90 Day Fiancé: Before the 90 Days"
         },
         {
           "rank": 7,
-          "title": "Dragon Ball Super: Beerus"
+          "title": "La Promesa"
         },
         {
           "rank": 8,
-          "title": "Bake Off Brasil: Mão na Massa"
+          "title": "Line of Fire"
         },
         {
           "rank": 9,
-          "title": "Line of Fire"
+          "title": "Dragon Ball Super: Beerus"
         },
         {
           "rank": 10,
@@ -134,11 +134,11 @@
       "movies": [
         {
           "rank": 1,
-          "title": "Practical Magic 2"
+          "title": "Spider-Man: Brand New Day"
         },
         {
           "rank": 2,
-          "title": "Spider-Man: Brand New Day"
+          "title": "Practical Magic 2"
         },
         {
           "rank": 3,
@@ -146,11 +146,11 @@
         },
         {
           "rank": 4,
-          "title": "Breeder"
+          "title": "The Whistler"
         },
         {
           "rank": 5,
-          "title": "The Whistler"
+          "title": "Breeder"
         },
         {
           "rank": 6,
@@ -158,15 +158,15 @@
         },
         {
           "rank": 7,
-          "title": "The End of Oak Street"
-        },
-        {
-          "rank": 8,
           "title": "Dune: Part Two"
         },
         {
+          "rank": 8,
+          "title": "The End of Oak Street"
+        },
+        {
           "rank": 9,
-          "title": "The Night Before"
+          "title": "Practical Magic"
         },
         {
           "rank": 10,
@@ -182,11 +182,11 @@
         },
         {
           "rank": 2,
-          "title": "Dexter: Resurrection"
+          "title": "Dexter"
         },
         {
           "rank": 3,
-          "title": "Dexter"
+          "title": "Dexter: Resurrection"
         },
         {
           "rank": 4,
@@ -198,23 +198,23 @@
         },
         {
           "rank": 6,
-          "title": "UFC"
-        },
-        {
-          "rank": 7,
           "title": "Ghosts"
         },
         {
-          "rank": 8,
-          "title": "SpongeBob SquarePants"
+          "rank": 7,
+          "title": "Sheriff Country"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Marshals"
         },
         {
+          "rank": 9,
+          "title": "UFC"
+        },
+        {
           "rank": 10,
-          "title": "Criminal Minds"
+          "title": "Yellowstone"
         }
       ],
       "movies": [
@@ -224,11 +224,11 @@
         },
         {
           "rank": 2,
-          "title": "Drive Through Fire"
+          "title": "Oscar Shaw"
         },
         {
           "rank": 3,
-          "title": "Oscar Shaw"
+          "title": "Drive Through Fire"
         },
         {
           "rank": 4,
@@ -236,27 +236,27 @@
         },
         {
           "rank": 5,
-          "title": "Top Gun: Maverick"
-        },
-        {
-          "rank": 6,
           "title": "Off the Grid"
         },
         {
-          "rank": 7,
-          "title": "The Bayou"
+          "rank": 6,
+          "title": "Top Gun: Maverick"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Exit Protocol"
         },
         {
+          "rank": 8,
+          "title": "The Bayou"
+        },
+        {
           "rank": 9,
-          "title": "Exit 8"
+          "title": "Hungria: A Escolha de um Sonho"
         },
         {
           "rank": 10,
-          "title": "Passenger"
+          "title": "Avatar Aang: The Last Airbender"
         }
       ]
     },
@@ -272,11 +272,11 @@
         },
         {
           "rank": 3,
-          "title": "Bad Monkey"
+          "title": "Ted Lasso"
         },
         {
           "rank": 4,
-          "title": "Ted Lasso"
+          "title": "Silo"
         },
         {
           "rank": 5,
@@ -284,7 +284,7 @@
         },
         {
           "rank": 6,
-          "title": "Silo"
+          "title": "Bad Monkey"
         },
         {
           "rank": 7,
@@ -296,11 +296,11 @@
         },
         {
           "rank": 9,
-          "title": "Stick"
+          "title": "See"
         },
         {
           "rank": 10,
-          "title": "See"
+          "title": "Stick"
         }
       ],
       "movies": [
@@ -318,11 +318,11 @@
         },
         {
           "rank": 4,
-          "title": "Mayday"
+          "title": "F1"
         },
         {
           "rank": 5,
-          "title": "F1"
+          "title": "Mayday"
         },
         {
           "rank": 6,
@@ -338,11 +338,11 @@
         },
         {
           "rank": 9,
-          "title": "Wolfs"
+          "title": "Matchbox the Movie"
         },
         {
           "rank": 10,
-          "title": "Matchbox the Movie"
+          "title": "Wolfs"
         }
       ]
     },
@@ -354,27 +354,27 @@
         },
         {
           "rank": 2,
-          "title": "Tokyo Revengers"
-        },
-        {
-          "rank": 3,
           "title": "Loki"
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "VisionQuest"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "The Remarried Empress"
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Only Murders in the Building"
         },
         {
+          "rank": 6,
+          "title": "Tokyo Revengers"
+        },
+        {
           "rank": 7,
-          "title": "Merry Berry Love"
+          "title": "The Voice Brasil"
         },
         {
           "rank": 8,
@@ -382,11 +382,11 @@
         },
         {
           "rank": 9,
-          "title": "The Kardashians"
+          "title": "Merry Berry Love"
         },
         {
           "rank": 10,
-          "title": "The Voice Brasil"
+          "title": "Bluey Compilations"
         }
       ],
       "movies": [
@@ -400,15 +400,15 @@
         },
         {
           "rank": 3,
-          "title": "Home Alone"
-        },
-        {
-          "rank": 4,
           "title": "The Fantastic 4: First Steps"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Thunderbolts*"
+        },
+        {
+          "rank": 5,
+          "title": "Home Alone"
         },
         {
           "rank": 6,
@@ -416,7 +416,7 @@
         },
         {
           "rank": 7,
-          "title": "The Avengers"
+          "title": "X-Men"
         },
         {
           "rank": 8,
@@ -424,11 +424,11 @@
         },
         {
           "rank": 9,
-          "title": "X-Men"
+          "title": "Shang-Chi and the Legend of the Ten Rings"
         },
         {
           "rank": 10,
-          "title": "Minions"
+          "title": "The Avengers"
         }
       ]
     }
