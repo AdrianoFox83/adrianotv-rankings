@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-16T19:15:50.717Z",
+  "updated": "2026-12-17T15:36:00.425Z",
   "source": "FlixPatrol via FlareSolverr",
   "providers": {
     "prime": {
       "series": [
         {
           "rank": 1,
-          "title": "The Lord of the Rings: The Rings of Power"
+          "title": "Maxton Hall - The World Between Us"
         },
         {
           "rank": 2,
-          "title": "Maxton Hall - The World Between Us"
+          "title": "The Lord of the Rings: The Rings of Power"
         },
         {
           "rank": 3,
@@ -18,23 +18,23 @@
         },
         {
           "rank": 4,
-          "title": "Blade Runner 2099"
+          "title": "Nine to Six"
         },
         {
           "rank": 5,
-          "title": "Campus Drivers"
+          "title": "Blade Runner 2099"
         },
         {
           "rank": 6,
-          "title": "Off Campus"
+          "title": "Beast Games"
         },
         {
           "rank": 7,
-          "title": "See"
+          "title": "Campus Drivers"
         },
         {
           "rank": 8,
-          "title": "Nine to Six"
+          "title": "Off Campus"
         },
         {
           "rank": 9,
@@ -42,7 +42,7 @@
         },
         {
           "rank": 10,
-          "title": "Love for Rent"
+          "title": "See"
         }
       ],
       "movies": [
@@ -56,7 +56,7 @@
         },
         {
           "rank": 3,
-          "title": "You, Me & Tuscany"
+          "title": "The Invite"
         },
         {
           "rank": 4,
@@ -64,15 +64,15 @@
         },
         {
           "rank": 5,
-          "title": "The Invite"
+          "title": "You, Me & Tuscany"
         },
         {
           "rank": 6,
-          "title": "Alarum"
+          "title": "The Magic Faraway Tree"
         },
         {
           "rank": 7,
-          "title": "Obsession"
+          "title": "Alarum"
         },
         {
           "rank": 8,
@@ -80,7 +80,7 @@
         },
         {
           "rank": 9,
-          "title": "The Magic Faraway Tree"
+          "title": "Obsession"
         },
         {
           "rank": 10,
@@ -92,11 +92,11 @@
       "series": [
         {
           "rank": 1,
-          "title": "The Gilded Age"
+          "title": "City of God: The Fight Rages On"
         },
         {
           "rank": 2,
-          "title": "City of God: The Fight Rages On"
+          "title": "The Gilded Age"
         },
         {
           "rank": 3,
@@ -120,7 +120,7 @@
         },
         {
           "rank": 8,
-          "title": "Next Level Chef"
+          "title": "Deadliest Catch"
         },
         {
           "rank": 9,
@@ -128,7 +128,7 @@
         },
         {
           "rank": 10,
-          "title": "90 Day Fiancé: Before the 90 Days"
+          "title": "Strike"
         }
       ],
       "movies": [
@@ -146,7 +146,7 @@
         },
         {
           "rank": 4,
-          "title": "Breeder"
+          "title": "Dune: Part Two"
         },
         {
           "rank": 5,
@@ -154,11 +154,11 @@
         },
         {
           "rank": 6,
-          "title": "Dune: Part Two"
+          "title": "The Whistler"
         },
         {
           "rank": 7,
-          "title": "The Whistler"
+          "title": "Breeder"
         },
         {
           "rank": 8,
@@ -166,11 +166,11 @@
         },
         {
           "rank": 9,
-          "title": "Practical Magic"
+          "title": "White Chicks"
         },
         {
           "rank": 10,
-          "title": "White Chicks"
+          "title": "Hotel Transylvania 3: Summer Vacation"
         }
       ]
     },
@@ -202,11 +202,11 @@
         },
         {
           "rank": 7,
-          "title": "SpongeBob SquarePants"
+          "title": "Criminal Minds"
         },
         {
           "rank": 8,
-          "title": "Criminal Minds"
+          "title": "SpongeBob SquarePants"
         },
         {
           "rank": 9,
@@ -214,21 +214,21 @@
         },
         {
           "rank": 10,
-          "title": "Sheriff Country"
+          "title": "Yellowstone"
         }
       ],
       "movies": [
         {
           "rank": 1,
-          "title": "Oscar Shaw"
-        },
-        {
-          "rank": 2,
           "title": "Drive Through Fire"
         },
         {
-          "rank": 3,
+          "rank": 2,
           "title": "Scary Movie"
+        },
+        {
+          "rank": 3,
+          "title": "Oscar Shaw"
         },
         {
           "rank": 4,
@@ -236,27 +236,27 @@
         },
         {
           "rank": 5,
-          "title": "Off the Grid"
-        },
-        {
-          "rank": 6,
           "title": "Top Gun: Maverick"
         },
         {
-          "rank": 7,
-          "title": "An Unexpected Christmas"
+          "rank": 6,
+          "title": "Off the Grid"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Exit Protocol"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "The Bayou"
         },
         {
+          "rank": 9,
+          "title": "An Unexpected Christmas"
+        },
+        {
           "rank": 10,
-          "title": "A Score to Settle"
+          "title": "Hungria: A Escolha de um Sonho"
         }
       ]
     },
@@ -272,31 +272,31 @@
         },
         {
           "rank": 3,
-          "title": "Ted Lasso"
+          "title": "Stick"
         },
         {
           "rank": 4,
-          "title": "Silo"
-        },
-        {
-          "rank": 5,
-          "title": "Timberlake"
-        },
-        {
-          "rank": 6,
           "title": "Bad Monkey"
         },
         {
+          "rank": 5,
+          "title": "Ted Lasso"
+        },
+        {
+          "rank": 6,
+          "title": "Silo"
+        },
+        {
           "rank": 7,
-          "title": "Slow Horses"
+          "title": "Timberlake"
         },
         {
           "rank": 8,
-          "title": "Dark Matter"
+          "title": "Slow Horses"
         },
         {
           "rank": 9,
-          "title": "Stick"
+          "title": "Dark Matter"
         },
         {
           "rank": 10,
@@ -314,31 +314,31 @@
         },
         {
           "rank": 3,
-          "title": "Fountain of Youth"
-        },
-        {
-          "rank": 4,
-          "title": "F1"
-        },
-        {
-          "rank": 5,
           "title": "Snoopy Presents: 12 Days of Snoopy"
         },
         {
+          "rank": 4,
+          "title": "Fountain of Youth"
+        },
+        {
+          "rank": 5,
+          "title": "F1"
+        },
+        {
           "rank": 6,
-          "title": "Mayday"
+          "title": "A Charlie Brown Christmas"
         },
         {
           "rank": 7,
-          "title": "The Gorge"
+          "title": "Mayday"
         },
         {
           "rank": 8,
-          "title": "Matchbox the Movie"
+          "title": "The Gorge"
         },
         {
           "rank": 9,
-          "title": "A Charlie Brown Christmas"
+          "title": "Matchbox the Movie"
         },
         {
           "rank": 10,
@@ -408,11 +408,11 @@
         },
         {
           "rank": 5,
-          "title": "X-Men"
+          "title": "Deadpool & Wolverine"
         },
         {
           "rank": 6,
-          "title": "Home Alone"
+          "title": "X-Men"
         },
         {
           "rank": 7,
@@ -420,7 +420,7 @@
         },
         {
           "rank": 8,
-          "title": "The Dog Stars"
+          "title": "Doctor Strange in the Multiverse of Madness"
         },
         {
           "rank": 9,
@@ -428,7 +428,7 @@
         },
         {
           "rank": 10,
-          "title": "Deadpool & Wolverine"
+          "title": "Home Alone"
         }
       ]
     }
