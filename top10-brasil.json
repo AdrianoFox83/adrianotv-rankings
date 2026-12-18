@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:36:00.425Z",
+  "updated": "2026-12-18T15:35:09.426Z",
   "source": "FlixPatrol via FlareSolverr",
   "providers": {
     "prime": {
@@ -10,31 +10,31 @@
         },
         {
           "rank": 2,
-          "title": "The Lord of the Rings: The Rings of Power"
-        },
-        {
-          "rank": 3,
-          "title": "The Chosen"
-        },
-        {
-          "rank": 4,
-          "title": "Nine to Six"
-        },
-        {
-          "rank": 5,
-          "title": "Blade Runner 2099"
-        },
-        {
-          "rank": 6,
           "title": "Beast Games"
         },
         {
+          "rank": 3,
+          "title": "Nine to Six"
+        },
+        {
+          "rank": 4,
+          "title": "The Lord of the Rings: The Rings of Power"
+        },
+        {
+          "rank": 5,
+          "title": "The Chosen"
+        },
+        {
+          "rank": 6,
+          "title": "Blade Runner 2099"
+        },
+        {
           "rank": 7,
-          "title": "Campus Drivers"
+          "title": "Off Campus"
         },
         {
           "rank": 8,
-          "title": "Off Campus"
+          "title": "Campus Drivers"
         },
         {
           "rank": 9,
@@ -56,11 +56,11 @@
         },
         {
           "rank": 3,
-          "title": "The Invite"
+          "title": "Clashing Through the Snow"
         },
         {
           "rank": 4,
-          "title": "Clashing Through the Snow"
+          "title": "The Invite"
         },
         {
           "rank": 5,
@@ -80,7 +80,7 @@
         },
         {
           "rank": 9,
-          "title": "Obsession"
+          "title": "Red One"
         },
         {
           "rank": 10,
@@ -92,23 +92,23 @@
       "series": [
         {
           "rank": 1,
-          "title": "City of God: The Fight Rages On"
+          "title": "Aeroporto: Área Restrita"
         },
         {
           "rank": 2,
-          "title": "The Gilded Age"
+          "title": "City of God: The Fight Rages On"
         },
         {
           "rank": 3,
-          "title": "MasterChef: Professionals (BR)"
+          "title": "The Gilded Age"
         },
         {
           "rank": 4,
-          "title": "La Promesa"
+          "title": "MasterChef: Professionals (BR)"
         },
         {
           "rank": 5,
-          "title": "Aeroporto: Área Restrita"
+          "title": "La Promesa"
         },
         {
           "rank": 6,
@@ -120,11 +120,11 @@
         },
         {
           "rank": 8,
-          "title": "Deadliest Catch"
+          "title": "Leyla"
         },
         {
           "rank": 9,
-          "title": "Leyla"
+          "title": "Deadliest Catch"
         },
         {
           "rank": 10,
@@ -142,15 +142,15 @@
         },
         {
           "rank": 3,
-          "title": "Batman: Knightfall Part 1: Knightfall"
+          "title": "Dune"
         },
         {
           "rank": 4,
-          "title": "Dune: Part Two"
+          "title": "Batman: Knightfall Part 1: Knightfall"
         },
         {
           "rank": 5,
-          "title": "Dune"
+          "title": "Dune: Part Two"
         },
         {
           "rank": 6,
@@ -202,11 +202,11 @@
         },
         {
           "rank": 7,
-          "title": "Criminal Minds"
+          "title": "SpongeBob SquarePants"
         },
         {
           "rank": 8,
-          "title": "SpongeBob SquarePants"
+          "title": "Criminal Minds"
         },
         {
           "rank": 9,
@@ -214,21 +214,21 @@
         },
         {
           "rank": 10,
-          "title": "Yellowstone"
+          "title": "CSI: Crime Scene Investigation"
         }
       ],
       "movies": [
         {
           "rank": 1,
-          "title": "Drive Through Fire"
+          "title": "The 12 Dates of Christmas"
         },
         {
           "rank": 2,
-          "title": "Scary Movie"
+          "title": "Drive Through Fire"
         },
         {
           "rank": 3,
-          "title": "Oscar Shaw"
+          "title": "Scary Movie"
         },
         {
           "rank": 4,
@@ -236,27 +236,27 @@
         },
         {
           "rank": 5,
-          "title": "Top Gun: Maverick"
+          "title": "Oscar Shaw"
         },
         {
           "rank": 6,
-          "title": "Off the Grid"
+          "title": "Top Gun: Maverick"
         },
         {
           "rank": 7,
-          "title": "Exit Protocol"
+          "title": "Off the Grid"
         },
         {
           "rank": 8,
-          "title": "The Bayou"
+          "title": "Exit Protocol"
         },
         {
           "rank": 9,
-          "title": "An Unexpected Christmas"
+          "title": "The Bayou"
         },
         {
           "rank": 10,
-          "title": "Hungria: A Escolha de um Sonho"
+          "title": "Dear Santa"
         }
       ]
     },
@@ -272,15 +272,15 @@
         },
         {
           "rank": 3,
-          "title": "Stick"
+          "title": "Ted Lasso"
         },
         {
           "rank": 4,
-          "title": "Bad Monkey"
+          "title": "Stick"
         },
         {
           "rank": 5,
-          "title": "Ted Lasso"
+          "title": "Bad Monkey"
         },
         {
           "rank": 6,
@@ -318,11 +318,11 @@
         },
         {
           "rank": 4,
-          "title": "Fountain of Youth"
+          "title": "F1"
         },
         {
           "rank": 5,
-          "title": "F1"
+          "title": "Fountain of Youth"
         },
         {
           "rank": 6,
@@ -358,15 +358,15 @@
         },
         {
           "rank": 3,
-          "title": "The Voice Brasil"
-        },
-        {
-          "rank": 4,
           "title": "VisionQuest"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "Only Murders in the Building"
+        },
+        {
+          "rank": 5,
+          "title": "The Voice Brasil"
         },
         {
           "rank": 6,
@@ -378,7 +378,7 @@
         },
         {
           "rank": 8,
-          "title": "One-Punch Man"
+          "title": "Dragon Ball Super: Beerus"
         },
         {
           "rank": 9,
@@ -386,7 +386,7 @@
         },
         {
           "rank": 10,
-          "title": "Tokyo Revengers"
+          "title": "One-Punch Man"
         }
       ],
       "movies": [
@@ -412,7 +412,7 @@
         },
         {
           "rank": 6,
-          "title": "X-Men"
+          "title": "Home Alone"
         },
         {
           "rank": 7,
@@ -420,15 +420,15 @@
         },
         {
           "rank": 8,
-          "title": "Doctor Strange in the Multiverse of Madness"
-        },
-        {
-          "rank": 9,
           "title": "The Avengers"
         },
         {
+          "rank": 9,
+          "title": "Doctor Strange in the Multiverse of Madness"
+        },
+        {
           "rank": 10,
-          "title": "Home Alone"
+          "title": "X-Men"
         }
       ]
     }
