@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:35:09.426Z",
+  "updated": "2026-12-19T14:51:58.853Z",
   "source": "FlixPatrol via FlareSolverr",
   "providers": {
     "prime": {
@@ -14,11 +14,11 @@
         },
         {
           "rank": 3,
-          "title": "Nine to Six"
+          "title": "The Lord of the Rings: The Rings of Power"
         },
         {
           "rank": 4,
-          "title": "The Lord of the Rings: The Rings of Power"
+          "title": "Nine to Six"
         },
         {
           "rank": 5,
@@ -48,35 +48,35 @@
       "movies": [
         {
           "rank": 1,
-          "title": "Disclosure Day"
+          "title": "Runner"
         },
         {
           "rank": 2,
-          "title": "The Man with the Bag"
+          "title": "Disclosure Day"
         },
         {
           "rank": 3,
-          "title": "Clashing Through the Snow"
+          "title": "The Man with the Bag"
         },
         {
           "rank": 4,
-          "title": "The Invite"
+          "title": "Clashing Through the Snow"
         },
         {
           "rank": 5,
-          "title": "You, Me & Tuscany"
+          "title": "The Invite"
         },
         {
           "rank": 6,
-          "title": "The Magic Faraway Tree"
+          "title": "You, Me & Tuscany"
         },
         {
           "rank": 7,
-          "title": "Alarum"
+          "title": "The Magic Faraway Tree"
         },
         {
           "rank": 8,
-          "title": "Kalakal"
+          "title": "Harry Potter and the Philosopher's Stone"
         },
         {
           "rank": 9,
@@ -84,7 +84,7 @@
         },
         {
           "rank": 10,
-          "title": "Harry Potter and the Philosopher's Stone"
+          "title": "Kalakal"
         }
       ]
     },
@@ -92,15 +92,15 @@
       "series": [
         {
           "rank": 1,
-          "title": "Aeroporto: Área Restrita"
+          "title": "Georgie & Mandy's First Marriage"
         },
         {
           "rank": 2,
-          "title": "City of God: The Fight Rages On"
+          "title": "Aeroporto: Área Restrita"
         },
         {
           "rank": 3,
-          "title": "The Gilded Age"
+          "title": "City of God: The Fight Rages On"
         },
         {
           "rank": 4,
@@ -108,27 +108,27 @@
         },
         {
           "rank": 5,
-          "title": "La Promesa"
+          "title": "The Gilded Age"
         },
         {
           "rank": 6,
-          "title": "The Wonderfully Weird World of Gumball"
+          "title": "La Promesa"
         },
         {
           "rank": 7,
-          "title": "Wild Heart"
+          "title": "The Wonderfully Weird World of Gumball"
         },
         {
           "rank": 8,
-          "title": "Leyla"
+          "title": "Wild Heart"
         },
         {
           "rank": 9,
-          "title": "Deadliest Catch"
+          "title": "Leyla"
         },
         {
           "rank": 10,
-          "title": "Strike"
+          "title": "Harry Potter: Wizards of Baking"
         }
       ],
       "movies": [
@@ -146,19 +146,19 @@
         },
         {
           "rank": 4,
-          "title": "Batman: Knightfall Part 1: Knightfall"
-        },
-        {
-          "rank": 5,
           "title": "Dune: Part Two"
         },
         {
+          "rank": 5,
+          "title": "Batman: Knightfall Part 1: Knightfall"
+        },
+        {
           "rank": 6,
-          "title": "The Whistler"
+          "title": "Open Season 3"
         },
         {
           "rank": 7,
-          "title": "Breeder"
+          "title": "The Whistler"
         },
         {
           "rank": 8,
@@ -166,11 +166,11 @@
         },
         {
           "rank": 9,
-          "title": "White Chicks"
+          "title": "Breeder"
         },
         {
           "rank": 10,
-          "title": "Hotel Transylvania 3: Summer Vacation"
+          "title": "The Bodyguard"
         }
       ]
     },
@@ -182,39 +182,39 @@
         },
         {
           "rank": 2,
-          "title": "Dexter"
-        },
-        {
-          "rank": 3,
-          "title": "South Park"
-        },
-        {
-          "rank": 4,
           "title": "Dexter: Resurrection"
         },
         {
+          "rank": 3,
+          "title": "Frisco King"
+        },
+        {
+          "rank": 4,
+          "title": "Dexter"
+        },
+        {
           "rank": 5,
-          "title": "MobLand"
+          "title": "South Park"
         },
         {
           "rank": 6,
-          "title": "Ghosts"
+          "title": "MobLand"
         },
         {
           "rank": 7,
-          "title": "SpongeBob SquarePants"
+          "title": "Ghosts"
         },
         {
           "rank": 8,
-          "title": "Criminal Minds"
+          "title": "SpongeBob SquarePants"
         },
         {
           "rank": 9,
-          "title": "Everybody Hates Chris"
+          "title": "Marshals"
         },
         {
           "rank": 10,
-          "title": "CSI: Crime Scene Investigation"
+          "title": "Sheriff Country"
         }
       ],
       "movies": [
@@ -224,19 +224,19 @@
         },
         {
           "rank": 2,
-          "title": "Drive Through Fire"
-        },
-        {
-          "rank": 3,
           "title": "Scary Movie"
         },
         {
+          "rank": 3,
+          "title": "Oscar Shaw"
+        },
+        {
           "rank": 4,
-          "title": "Thieves Highway"
+          "title": "Drive Through Fire"
         },
         {
           "rank": 5,
-          "title": "Oscar Shaw"
+          "title": "Thieves Highway"
         },
         {
           "rank": 6,
@@ -256,7 +256,7 @@
         },
         {
           "rank": 10,
-          "title": "Dear Santa"
+          "title": "Passenger"
         }
       ]
     },
@@ -276,11 +276,11 @@
         },
         {
           "rank": 4,
-          "title": "Stick"
+          "title": "Timberlake"
         },
         {
           "rank": 5,
-          "title": "Bad Monkey"
+          "title": "Stick"
         },
         {
           "rank": 6,
@@ -288,7 +288,7 @@
         },
         {
           "rank": 7,
-          "title": "Timberlake"
+          "title": "Bad Monkey"
         },
         {
           "rank": 8,
@@ -310,23 +310,23 @@
         },
         {
           "rank": 2,
-          "title": "Sunshine"
+          "title": "A Charlie Brown Christmas"
         },
         {
           "rank": 3,
-          "title": "Snoopy Presents: 12 Days of Snoopy"
+          "title": "Sunshine"
         },
         {
           "rank": 4,
-          "title": "F1"
+          "title": "Snoopy Presents: 12 Days of Snoopy"
         },
         {
           "rank": 5,
-          "title": "Fountain of Youth"
+          "title": "F1"
         },
         {
           "rank": 6,
-          "title": "A Charlie Brown Christmas"
+          "title": "Fountain of Youth"
         },
         {
           "rank": 7,
@@ -366,11 +366,11 @@
         },
         {
           "rank": 5,
-          "title": "The Voice Brasil"
+          "title": "The Remarried Empress"
         },
         {
           "rank": 6,
-          "title": "The Remarried Empress"
+          "title": "The Voice Brasil"
         },
         {
           "rank": 7,
@@ -378,15 +378,15 @@
         },
         {
           "rank": 8,
-          "title": "Dragon Ball Super: Beerus"
-        },
-        {
-          "rank": 9,
           "title": "Coven Academy"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "One-Punch Man"
+        },
+        {
+          "rank": 10,
+          "title": "The Simpsons"
         }
       ],
       "movies": [
@@ -408,27 +408,27 @@
         },
         {
           "rank": 5,
-          "title": "Deadpool & Wolverine"
-        },
-        {
-          "rank": 6,
           "title": "Home Alone"
         },
         {
-          "rank": 7,
-          "title": "Shang-Chi and the Legend of the Ten Rings"
-        },
-        {
-          "rank": 8,
+          "rank": 6,
           "title": "The Avengers"
         },
         {
+          "rank": 7,
+          "title": "Deadpool & Wolverine"
+        },
+        {
+          "rank": 8,
+          "title": "Shang-Chi and the Legend of the Ten Rings"
+        },
+        {
           "rank": 9,
-          "title": "Doctor Strange in the Multiverse of Madness"
+          "title": "The Dog Stars"
         },
         {
           "rank": 10,
-          "title": "X-Men"
+          "title": "Doctor Strange in the Multiverse of Madness"
         }
       ]
     }
