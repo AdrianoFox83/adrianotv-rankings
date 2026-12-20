@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:51:58.853Z",
+  "updated": "2026-12-20T15:01:41.096Z",
   "source": "FlixPatrol via FlareSolverr",
   "providers": {
     "prime": {
@@ -10,19 +10,19 @@
         },
         {
           "rank": 2,
-          "title": "Beast Games"
-        },
-        {
-          "rank": 3,
           "title": "The Lord of the Rings: The Rings of Power"
         },
         {
+          "rank": 3,
+          "title": "Beast Games"
+        },
+        {
           "rank": 4,
-          "title": "Nine to Six"
+          "title": "The Chosen"
         },
         {
           "rank": 5,
-          "title": "The Chosen"
+          "title": "Nine to Six"
         },
         {
           "rank": 6,
@@ -42,7 +42,7 @@
         },
         {
           "rank": 10,
-          "title": "See"
+          "title": "Reacher"
         }
       ],
       "movies": [
@@ -68,23 +68,23 @@
         },
         {
           "rank": 6,
-          "title": "You, Me & Tuscany"
-        },
-        {
-          "rank": 7,
-          "title": "The Magic Faraway Tree"
-        },
-        {
-          "rank": 8,
-          "title": "Harry Potter and the Philosopher's Stone"
-        },
-        {
-          "rank": 9,
           "title": "Red One"
         },
         {
-          "rank": 10,
+          "rank": 7,
+          "title": "You, Me & Tuscany"
+        },
+        {
+          "rank": 8,
+          "title": "Alarum"
+        },
+        {
+          "rank": 9,
           "title": "Kalakal"
+        },
+        {
+          "rank": 10,
+          "title": "Obsession"
         }
       ]
     },
@@ -92,7 +92,7 @@
       "series": [
         {
           "rank": 1,
-          "title": "Georgie & Mandy's First Marriage"
+          "title": "MasterChef: Professionals (BR)"
         },
         {
           "rank": 2,
@@ -100,11 +100,11 @@
         },
         {
           "rank": 3,
-          "title": "City of God: The Fight Rages On"
+          "title": "Georgie & Mandy's First Marriage"
         },
         {
           "rank": 4,
-          "title": "MasterChef: Professionals (BR)"
+          "title": "City of God: The Fight Rages On"
         },
         {
           "rank": 5,
@@ -116,29 +116,29 @@
         },
         {
           "rank": 7,
-          "title": "The Wonderfully Weird World of Gumball"
+          "title": "Dragon Ball Super: Beerus"
         },
         {
           "rank": 8,
-          "title": "Wild Heart"
+          "title": "The Wonderfully Weird World of Gumball"
         },
         {
           "rank": 9,
-          "title": "Leyla"
+          "title": "Wild Heart"
         },
         {
           "rank": 10,
-          "title": "Harry Potter: Wizards of Baking"
+          "title": "Bake Off Brasil: Mão na Massa"
         }
       ],
       "movies": [
         {
           "rank": 1,
-          "title": "Spider-Man: Brand New Day"
+          "title": "Resident Evil"
         },
         {
           "rank": 2,
-          "title": "Practical Magic 2"
+          "title": "Spider-Man: Brand New Day"
         },
         {
           "rank": 3,
@@ -146,19 +146,19 @@
         },
         {
           "rank": 4,
-          "title": "Dune: Part Two"
+          "title": "Practical Magic 2"
         },
         {
           "rank": 5,
-          "title": "Batman: Knightfall Part 1: Knightfall"
+          "title": "Dune: Part Two"
         },
         {
           "rank": 6,
-          "title": "Open Season 3"
+          "title": "Batman: Knightfall Part 1: Knightfall"
         },
         {
           "rank": 7,
-          "title": "The Whistler"
+          "title": "Breeder"
         },
         {
           "rank": 8,
@@ -166,11 +166,11 @@
         },
         {
           "rank": 9,
-          "title": "Breeder"
+          "title": "The Bodyguard"
         },
         {
           "rank": 10,
-          "title": "The Bodyguard"
+          "title": "The Whistler"
         }
       ]
     },
@@ -194,11 +194,11 @@
         },
         {
           "rank": 5,
-          "title": "South Park"
+          "title": "MobLand"
         },
         {
           "rank": 6,
-          "title": "MobLand"
+          "title": "South Park"
         },
         {
           "rank": 7,
@@ -206,7 +206,7 @@
         },
         {
           "rank": 8,
-          "title": "SpongeBob SquarePants"
+          "title": "Sheriff Country"
         },
         {
           "rank": 9,
@@ -214,7 +214,7 @@
         },
         {
           "rank": 10,
-          "title": "Sheriff Country"
+          "title": "Criminal Minds"
         }
       ],
       "movies": [
@@ -224,7 +224,7 @@
         },
         {
           "rank": 2,
-          "title": "Scary Movie"
+          "title": "Drive Through Fire"
         },
         {
           "rank": 3,
@@ -232,7 +232,7 @@
         },
         {
           "rank": 4,
-          "title": "Drive Through Fire"
+          "title": "Scary Movie"
         },
         {
           "rank": 5,
@@ -240,11 +240,11 @@
         },
         {
           "rank": 6,
-          "title": "Top Gun: Maverick"
+          "title": "Off the Grid"
         },
         {
           "rank": 7,
-          "title": "Off the Grid"
+          "title": "Top Gun: Maverick"
         },
         {
           "rank": 8,
@@ -252,11 +252,11 @@
         },
         {
           "rank": 9,
-          "title": "The Bayou"
+          "title": "The Courier"
         },
         {
           "rank": 10,
-          "title": "Passenger"
+          "title": "The Bayou"
         }
       ]
     },
@@ -280,11 +280,11 @@
         },
         {
           "rank": 5,
-          "title": "Stick"
+          "title": "Silo"
         },
         {
           "rank": 6,
-          "title": "Silo"
+          "title": "Stick"
         },
         {
           "rank": 7,
@@ -318,11 +318,11 @@
         },
         {
           "rank": 4,
-          "title": "Snoopy Presents: 12 Days of Snoopy"
+          "title": "F1"
         },
         {
           "rank": 5,
-          "title": "F1"
+          "title": "Snoopy Presents: 12 Days of Snoopy"
         },
         {
           "rank": 6,
@@ -338,11 +338,11 @@
         },
         {
           "rank": 9,
-          "title": "Matchbox the Movie"
+          "title": "Wolfs"
         },
         {
           "rank": 10,
-          "title": "Wolfs"
+          "title": "Matchbox the Movie"
         }
       ]
     },
@@ -350,19 +350,19 @@
       "series": [
         {
           "rank": 1,
-          "title": "Percy Jackson and the Olympians"
+          "title": "Tokyo Revengers"
         },
         {
           "rank": 2,
-          "title": "Loki"
+          "title": "Percy Jackson and the Olympians"
         },
         {
           "rank": 3,
-          "title": "VisionQuest"
+          "title": "Loki"
         },
         {
           "rank": 4,
-          "title": "Only Murders in the Building"
+          "title": "VisionQuest"
         },
         {
           "rank": 5,
@@ -370,7 +370,7 @@
         },
         {
           "rank": 6,
-          "title": "The Voice Brasil"
+          "title": "Only Murders in the Building"
         },
         {
           "rank": 7,
@@ -378,7 +378,7 @@
         },
         {
           "rank": 8,
-          "title": "Coven Academy"
+          "title": "The Voice Brasil"
         },
         {
           "rank": 9,
@@ -412,11 +412,11 @@
         },
         {
           "rank": 6,
-          "title": "The Avengers"
+          "title": "The Dog Stars"
         },
         {
           "rank": 7,
-          "title": "Deadpool & Wolverine"
+          "title": "The Avengers"
         },
         {
           "rank": 8,
@@ -424,11 +424,11 @@
         },
         {
           "rank": 9,
-          "title": "The Dog Stars"
+          "title": "Deadpool & Wolverine"
         },
         {
           "rank": 10,
-          "title": "Doctor Strange in the Multiverse of Madness"
+          "title": "Toy Story 5"
         }
       ]
     }
